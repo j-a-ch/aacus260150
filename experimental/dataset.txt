@@ -1,0 +1,26 @@
+The files of this folder are the .CSV files of the measured values of the sound field at the different positions of the roof. 
+
+The results were measured simultaneously with 8 omnidirectional microphones at different heights and distances to a parpet. 
+
+The CSV title are also a descriptive value of the simulation
+
+The following codification applies
+
+"conv" relates to the conventional roof configuration
+"G-Glass" relates to the green-Glass configuration 
+"G-Green" relates to the green-green configuration
+
+The suffix of the file title relates to the position of the measurements, wether if the criteria is a horizontal array (H) or a vertical-distance to the parapet array (d) in decimeters.  
+
+As an example, when the title is, "conv_H20.csv", we are showing the data for the conventional roof, with a horizontal array that is raised 2.00 m from the floor.
+
+A second example would be "G-Glass_d10", where we are showing the data for the Green-glass roof, with a vertical array that is 1.0m away from the parapet. 
+
+-----
+
+The internal structure of the CSV file is the following.
+
+#freq -- The first column of the file is the frequency third-octave band "freq", ranging from 0.4 to 10000 Hz. 
+
+#h= or #d= -- The rest of columns (8) are the sound pressure levels in at every height (if in a "d", or vertical case) or every distance to the wall (if in a H , or horizontal case),  with no correction (Z values). Sound pressure values are expressed in dB. 
+
